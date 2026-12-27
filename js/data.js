@@ -1,6 +1,6 @@
 'use strict';
 // ===================== LES DONNÉES DE LA NUIT =====================
-const VERSION = 1, NSLOT = 3, START_YEAR = 2027;
+const VERSION = 1, NSLOT = 3, START_YEAR = window.MEGA ? MEGA.y0 : 2027;
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
 
 // ---------- Villes : sc = monde dehors le samedi, r = loyers, mer = une plage, ete = tout se joue l'été, w = réputation demandée ----------

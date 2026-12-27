@@ -47,7 +47,7 @@ const DUO1 = {Il: 'L’un des deux', il: 'l’un des deux', lui: 'eux', Lui: 'Eu
 const gx = (p, s) => String(s).replace(/\{([^{}|]*)\|([^{}|]*)(?:\|([^{}|]*))?\}/g, (m, a, b, c) => p && p.duo ? (c != null ? c : DUO1[a] || a) : p && p.g === 'f' ? b : a);
 const me = s => gx({g: S ? S.g : 'h'}, s);
 // ---------- Le calendrier : un tour = une semaine, un samedi à la fois ----------
-const dOf = t => new Date(Date.UTC(START_YEAR, 0, 2 + 7 * t)), dayN = d => d.getUTCDate() === 1 ? '1er' : String(d.getUTCDate());
+const dOf = t => new Date(Date.UTC(START_YEAR, window.MEGA ? MEGA.m0 : 0, 2 + 7 * t)), dayN = d => d.getUTCDate() === 1 ? '1er' : String(d.getUTCDate());
 const dateOf = t => { const d = dOf(t); return dayN(d) + ' ' + MOIS[d.getUTCMonth()] + ' ' + d.getUTCFullYear(); }, dateStr = () => dateOf(S.t), satS = t => { const d = dOf(t == null ? S.t : t); return 'Samedi ' + dayN(d) + ' ' + MOIS[d.getUTCMonth()]; };
 function setDate() { const d = dOf(S.t); S.m = d.getUTCMonth(); S.y = d.getUTCFullYear(); }
 // un soir qui compte tombe-t-il cette semaine-là ? (du lundi au dimanche)
