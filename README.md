@@ -3,7 +3,7 @@
 Jeu de gestion et de simulation de vie sur les boîtes de nuit, au tour par tour (un tour = une semaine). Un opus de la série Empire, avec Empire Bancaire, Empire Fast-Food, Empire Clandestin, Empire Platine, Empire MMA et Empire Sape.
 Commence devant douze personnes, et finis en face de la mer avec cinq mille autres. Quatre départs (videur chez quelqu'un, DJ de chambre, héritier du dancing, orga de soirées) et une bande avec son caractère, sa mémoire et ses rancunes.
 
-**Chaque samedi se joue en direct** : la porte (écouter, contrôler, trancher), les platines (choisir le morceau, le caler sur le temps, lâcher le drop), le carré VIP, et les galères à régler en quelques secondes. Tu passes d'un poste à l'autre pendant que la nuit avance. Ou tu confies la soirée à ta bande.
+**Tes samedis, tes choix** : la nuit avance toute seule et s’arrête trois ou quatre fois, à la porte, à la musique, au carré VIP, ou quand ça tourne mal. Tu lis, tu choisis, sans chrono. Ou tu confies la soirée à ta bande.
 
 **Mode histoire : « Pour la dernière »** : une vieille discothèque sur la Nationale 7, une cassette, et cinq semaines pour la sauver. Cinq chapitres, cinq nuits à jouer, des choix qui restent, quatre fins.
 
@@ -11,7 +11,7 @@ Commence devant douze personnes, et finis en face de la mer avec cinq mille autr
 
 **Autour de la piste** : de la cave de quatre-vingt-quinze places au temple d'Ibiza, les affiches, les thèmes, les DJ à inviter et leurs cachets à négocier, le studio pour fabriquer tes morceaux, les réseaux, les voisins, un rival, la famille, l'amour, une arrière-salle et ses conséquences.
 
-**Tes vrais sons** : onglet Son, ajoute un fichier audio de ton téléphone, et il passe dans tes soirées, avec le filtre et les drops. Il reste dans ton navigateur.
+**Tes vrais sons** : onglet Son, ajoute un fichier audio de ton téléphone, et tu peux le passer dans tes soirées. Il reste dans ton navigateur.
 
 **Trois niveaux de difficulté**, à changer quand on veut.
 

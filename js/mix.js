@@ -106,7 +106,7 @@ const loopStop = () => { mxStop(); };
 function mxSleep(h) { const c = AU.c; if (!c) return; try { if (h) { if (c.state === 'running') { MX.slp = 1; const p = c.suspend(); if (p && p.catch) p.catch(() => {}); } } else if (MX.slp || MX.on) { MX.slp = 0; MX.wait = 0; const p = c.resume(); if (p && p.catch) p.catch(() => {}); } } catch (e) {} }
 // certains téléphones ne rendent le son qu'au prochain doigt posé
 function mxWake() { const c = AU.c; if (!c) return; if (c.state !== 'running') { try { const p = c.resume(); if (p && p.then) p.then(mxBack, () => {}); } catch (e) {} } else if (MX.on && !MX.c) mxBack(); }
-function mxBack() { if (!MX.on || MX.c || !AU.mus || !AU.c || AU.c.state !== 'running' || !MX.dk.length || (NT && NT.D && NT.D.hold)) return; const t = MX.dk[MX.dk.length - 1].tr, r = MX.room, p = MX.prev; mxStart(t, r === 'x' ? 'dj' : r); MX.prev = p; }
+function mxBack() { if (!MX.on || MX.c || !AU.mus || !AU.c || AU.c.state !== 'running' || !MX.dk.length) return; const t = MX.dk[MX.dk.length - 1].tr, r = MX.room, p = MX.prev; mxStart(t, r === 'x' ? 'dj' : r); MX.prev = p; }
 // écouter un morceau depuis les menus
 function mxPreview(tr) { if (MX.prev === tr.id) { mxStop(); return 0; } if (!AU.mus) { toast('La musique est coupée : rallume-la dans « Moi »'); return 0; } mxStart(tr, 'dj'); MX.prev = tr.id; return 1; }
 
