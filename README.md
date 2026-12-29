@@ -3,7 +3,9 @@
 Jeu de gestion et de simulation de vie sur les boîtes de nuit, au tour par tour (un tour = une semaine). Un opus de la série Empire, avec Empire Bancaire, Empire Fast-Food, Empire Clandestin, Empire Platine, Empire MMA et Empire Sape.
 Commence devant douze personnes, et finis en face de la mer avec cinq mille autres. Quatre départs (videur chez quelqu'un, DJ de chambre, héritier du dancing, orga de soirées) et une bande avec son caractère, sa mémoire et ses rancunes.
 
-**Tes samedis, tes choix** : la nuit avance toute seule et s’arrête trois ou quatre fois, à la porte, à la musique, au carré VIP, ou quand ça tourne mal. Tu lis, tu choisis, sans chrono. Ou tu confies la soirée à ta bande.
+**Tes samedis, tes choix** : la nuit avance toute seule et s’arrête trois ou quatre fois, à la porte, à la musique, au carré VIP, ou quand ça tourne mal. Tu lis, tu choisis, sans chrono. Ou tu confies la soirée à ta bande. Certaines réponses ont une suite : ce que tu dis à minuit te retombe dessus à trois heures.
+
+**Onze grandes soirées** qui n’arrivent qu’une fois : une star cachée, le quartier dans le noir, une noce sans salle, quarante centimètres de neige…
 
 **Mode histoire : « Pour la dernière »** : une vieille discothèque sur la Nationale 7, une cassette, et cinq semaines pour la sauver. Cinq chapitres, cinq nuits à jouer, des choix qui restent, quatre fins.
 
